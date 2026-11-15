@@ -26,9 +26,9 @@ zh-tw/   繁體（與簡體鏡像同構）
 
 檔案為 Markdown（含 Astro Starlight 元件語法的頁面原樣保留），各欄目附索引頁。
 
-## 繁體目錄（zh-tw）說明
+## 簡繁語料與鏡像說明
 
-繁體內容為 **OpenCC 機器轉繁（s2tw 台灣正體）+ 勘誤規則** 的產物：文本**以簡體（zh-cn）為準**；繁體錯字請開 issue，我們會在勘誤規則中修正後重新轉換（詳見 [CONTRIBUTING](CONTRIBUTING.zh-TW.md)）。
+簡體與繁體內容在上游**分別維護**，本倉按相同路徑逐位元組鏡像，不以簡體重新產生繁體。繁體主要來自人工審核的 2021 mdx 繁體底本；僅少數缺篇由 OpenCC（s2tw 台灣正體）自轉並附勘誤規則。任一側的錯字都可透過 PR 修正，維護者會回植到對應上游檔案（詳見 [CONTRIBUTING](CONTRIBUTING.zh-TW.md)）。
 
 ## 許可與版權（License）
 
@@ -40,4 +40,4 @@ zh-tw/   繁體（與簡體鏡像同構）
 
 ## English Summary
 
-**xianmi-texts** is the public text repository of [Xianmi Library](https://www.xianmi.co/) (显密文库), a free Chinese Buddhist digital library. Debut collection: public-domain Buddhist canon and classical commentarial works — 2,029 texts per side, mirrored in Simplified (`zh-cn/`, canonical) and Traditional (`zh-tw/`) Chinese. All included texts are in the public domain; our editorial layer (organization, collation, synopses) is released under [CC0 1.0](LICENSE). Traditional files are machine-converted from the Simplified side — please submit PRs against `zh-cn` only. See the Chinese text above for details, or open an issue.
+**xianmi-texts** is the public text repository of [Xianmi Library](https://www.xianmi.co/) (显密文库), a free Chinese Buddhist digital library. Debut collection: public-domain Buddhist canon and classical commentarial works — 2,029 texts per side, mirrored in Simplified (`zh-cn/`) and Traditional (`zh-tw/`) Chinese. All included texts are in the public domain; our editorial layer (organization, collation, synopses) is released under [CC0 1.0](LICENSE). Both sides are maintained separately upstream and mirrored byte-for-byte; only a small subset of Traditional files is machine-converted via OpenCC with errata rules. PRs may target either side. See the Chinese text above for details, or open an issue.

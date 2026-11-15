@@ -6,7 +6,7 @@
 
 ## 提 PR 前请读
 
-- **只对 `zh-cn` 提 PR**：繁体（`zh-tw`）是 OpenCC 机器转繁 + 勘误规则的产物，直接改繁体会与转换管线冲突。繁体错字请[开 issue](https://github.com/xianmi-lib/xianmi-texts/issues)，我们会在勘误规则中修正后重新转换。
+- **按对应底本选择 `zh-cn` 或 `zh-tw`**：简繁在上游分别维护，本仓按路径镜像，不要求只改简体。若同一内容需要双侧同步，请在 PR 说明两侧对应文件；少数 OpenCC 自转篇目的转换与勘误由维护者处理，贡献者无需自行跑转换管线。
 - PR 请写明：文件路径、原文位置、修改依据（底本/刻本/出处链接优先）。
 - 不接受大规模机器改写类 PR（重排、批量标点转换等）；此类需求请先开 issue 讨论。
 
@@ -29,4 +29,4 @@
 
 ## English Summary
 
-Contributions: please submit PRs against `zh-cn` (Simplified Chinese) only — `zh-tw` (Traditional) is machine-converted via OpenCC plus errata rules, and direct edits there conflict with the conversion pipeline. For Traditional typos, open an issue instead. Maintainers: after merging a community PR, the change **must be back-ported to the upstream content source** before the next publication, otherwise it will be overwritten by the next publish. Details are in the Chinese text above.
+Contributions: PRs may target `zh-cn` or `zh-tw` with the corresponding source evidence. Both sides are maintained separately upstream and mirrored here; only a small subset of Traditional files is machine-converted via OpenCC plus errata rules, which maintainers handle. Maintainers: after merging a community PR, the change **must be back-ported to the upstream content source** before the next publication, otherwise it will be overwritten by the next publish. Details are in the Chinese text above.
